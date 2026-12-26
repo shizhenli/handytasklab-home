@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HandyTaskLab — 20 Technical Troubleshooting Hubs &amp; Verified Guides</title>
+<meta name="description" content="Official hub for HandyTaskLab&#x27;s 20 specialized technical troubleshooting sites and 202 command-verified repair guides for home servers, NAS, Windows, Mac, and audio.">
+<link rel="canonical" href="https://handytasklab.com/">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="HandyTaskLab — 20 Technical Troubleshooting Hubs &amp; Verified Guides">
+<meta property="og:description" content="Official hub for HandyTaskLab&#x27;s 20 specialized technical troubleshooting sites and 202 command-verified repair guides for home servers, NAS, Windows, Mac, and audio.">
+<meta property="og:url" content="https://handytasklab.com/">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "HandyTaskLab", "url": "https://handytasklab.com/", "sameAs": ["https://github.com/shizhenli", "https://github.com/shizhenli/homelab-windows-troubleshooting-checklists"], "description": "Independent technical troubleshooting manuals, verification checklists, and diagnostic kits across 20 specialized computing, NAS, networking, and audio hubs."}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9TEJMZ2M2C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  if (location.hostname === 'handytasklab.com' || location.hostname.endsWith('.handytasklab.com')) {
+    gtag('config', 'G-9TEJMZ2M2C');
+    document.addEventListener('click', function(ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.getAttribute('href') || '';
+      if (href.indexOf('/diagnostic-kit') !== -1 || href.indexOf('creem.io') !== -1 || href.indexOf('#consult') !== -1 || href.indexOf('mailto:') === 0) {
+        gtag('event', 'cta_click', { link_url: a.href || href, link_text: (a.textContent || '').trim().slice(0, 80) });
+      }
+    });
+  }
+</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="/">
+      <span class="brand-badge">HT</span>
+      <span>HandyTaskLab</span>
+    </a>
+    <nav class="topnav" aria-label="Main navigation">
+      <a href="/#troubleshooting">Troubleshooting Hubs (20)</a>
+      <a href="/#featured-guides">Featured Guides</a>
+      <a href="/guides/">All 202 Guides</a>
+      <a href="/about/">Editorial Standards</a>
+      <a href="https://github.com/shizhenli/homelab-windows-troubleshooting-checklists" rel="noopener">GitHub Checklists</a>
+    </nav>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <span class="hero-kicker">HandyTaskLab Technical Troubleshooting Network</span>
+    <h1>Command-Verified Troubleshooting Guides for Home Servers, Windows, Mac &amp; Audio</h1>
+    <p class="lead">HandyTaskLab publishes verification-first repair manuals across 20 focused technical hubs—covering self-hosted apps, NAS backups, Windows 11 peripherals, file transfers, OBS multi-track audio, and local streaming.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#troubleshooting">Browse All 20 Hubs</a>
+      <a class="btn btn-ghost" href="/guides/">Explore All 202 Repair Guides</a>
+      <a class="btn btn-ghost" href="https://github.com/shizhenli/homelab-windows-troubleshooting-checklists" rel="noopener">Open-Source CLI Checklists</a>
+    </div>
+    <div class="stats-strip">
+      <div class="stat-box"><div class="stat-num">20</div><div class="stat-label">Specialized Troubleshooting Hubs</div></div>
+      <div class="stat-box"><div class="stat-num">202</div><div class="stat-label">Command-Verified Deep Guides</div></div>
+      <div class="stat-box"><div class="stat-num">20</div><div class="stat-label">Offline Diagnostic Kits</div></div>
+      <div class="stat-box"><div class="stat-num">0</div><div class="stat-label">Intrusive Ads or Pop-Ups</div></div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section id="troubleshooting">
+    <div class="section-head">
+      <h2>20 Specialized Troubleshooting Hubs</h2>
+      <p>Each hub focuses on one concrete technical stack with symptom triage tables, exact CLI commands, verification steps, rollback notes, and optional offline diagnostic kits.</p>
+    </div>
+    <h3 class="group-title">Home Server, NAS &amp; Self-Hosting</h3>
+    <p class="group-desc">Diagnostics for Docker services, reverse proxies, DNS filtering, private photo backups, and encrypted remote access.</p>
+    <div class="grid">
+      <article class="card">
+        <div>
+          <span class="card-tag">Remote Access Troubleshooting &middot; 12 guides</span>
+          <h4><a href="https://plex.handytasklab.com/">Plex Remote Access Help</a></h4>
+          <p>Fix Plex remote access when you are away from home: CGNAT, port forwarding, relay, Tailscale, and client testing.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://plex.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://plex.handytasklab.com/guides/plex-remote-access-help/">Flagship guide</a>
+          <a href="https://plex.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">Reverse Proxy &amp; SSL &middot; 11 guides</span>
+          <h4><a href="https://nginx-proxy-manager.handytasklab.com/">Nginx Proxy Manager SSL Help</a></h4>
+          <p>Remote help for Nginx Proxy Manager 502 errors, upstream reachability, DNS, and HTTPS verification.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://nginx-proxy-manager.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://nginx-proxy-manager.handytasklab.com/guides/nginx-proxy-manager-ssl-help/">Flagship guide</a>
+          <a href="https://nginx-proxy-manager.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">DNS Filtering &middot; 13 guides</span>
+          <h4><a href="https://pi-hole.handytasklab.com/">Pi-hole Setup Help</a></h4>
+          <p>Remote Pi-hole help for DNS filtering, broken browsing, one-device testing, and clean DNS rollback.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://pi-hole.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://pi-hole.handytasklab.com/guides/pi-hole-setup-help/">Flagship guide</a>
+          <a href="https://pi-hole.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">File Sync &middot; 15 guides</span>
+          <h4><a href="https://nextcloud-sync.handytasklab.com/">Nextcloud File Sync Help</a></h4>
+          <p>Remote Nextcloud help for stuck sync, permissions, conflict files, and one-folder verification.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://nextcloud-sync.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://nextcloud-sync.handytasklab.com/guides/nextcloud-file-sync-help/">Flagship guide</a>
+          <a href="https://nextcloud-sync.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">Document Workflow &middot; 12 guides</span>
+          <h4><a href="https://paperless.handytasklab.com/">Paperless-ngx Setup Help</a></h4>
+          <p>Remote Paperless-ngx help for documents stuck in consume, OCR failures, and search verification.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://paperless.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://paperless.handytasklab.com/guides/paperless-ngx-setup/">Flagship guide</a>
+          <a href="https://paperless.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">Backup &amp; Restore &middot; 12 guides</span>
+          <h4><a href="https://synology-backup.handytasklab.com/">Synology Offsite Backup Restore</a></h4>
+          <p>Remote help configuring a Synology offsite backup and proving a sample file can be restored.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://synology-backup.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://synology-backup.handytasklab.com/guides/synology-offsite-backup-restore/">Flagship guide</a>
+          <a href="https://synology-backup.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">Remote Access &middot; 12 guides</span>
+          <h4><a href="https://synology-tailscale.handytasklab.com/">Synology Tailscale Remote Access</a></h4>
+          <p>Remote help joining Synology and a client to Tailscale and verifying access from cellular data.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://synology-tailscale.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://synology-tailscale.handytasklab.com/guides/synology-tailscale-remote-access/">Flagship guide</a>
+          <a href="https://synology-tailscale.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">Photo Backup &middot; 12 guides</span>
+          <h4><a href="https://truenas-immich.handytasklab.com/">TrueNAS Immich Photo Backup</a></h4>
+          <p>Remote help when Immich stops backing up phone photos, with client, permission, storage, and read-back checks.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://truenas-immich.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://truenas-immich.handytasklab.com/guides/truenas-immich-photo-backup/">Flagship guide</a>
+          <a href="https://truenas-immich.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">Smart Home &middot; 11 guides</span>
+          <h4><a href="https://zigbee2mqtt.handytasklab.com/">Zigbee2MQTT Pairing Help</a></h4>
+          <p>Remote help for Zigbee2MQTT pairing failures, coordinator state, permit-join, and MQTT verification.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://zigbee2mqtt.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://zigbee2mqtt.handytasklab.com/guides/zigbee2mqtt-pairing-help/">Flagship guide</a>
+          <a href="https://zigbee2mqtt.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+    </div>
+    <h3 class="group-title">Windows, Mac &amp; Office Troubleshooting</h3>
+    <p class="group-desc">Step-by-step repair checklists for wireless printers, Bluetooth audio, SMB shares, PST archives, ARM VMs, and file transfers.</p>
+    <div class="grid">
+      <article class="card">
+        <div>
+          <span class="card-tag">Printing &middot; 10 guides</span>
+          <h4><a href="https://windows-printer.handytasklab.com/">Windows Wireless Printer Help</a></h4>
+          <p>Remote help for a Windows 11 wireless printer that shows offline, queues jobs, or prints nothing.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://windows-printer.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://windows-printer.handytasklab.com/guides/windows-wireless-printer-help/">Flagship guide</a>
+          <a href="https://windows-printer.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">Audio Devices &middot; 4 guides</span>
+          <h4><a href="https://windows-bluetooth.handytasklab.com/">Windows Bluetooth Headset Help</a></h4>
+          <p>Remote help for a Windows Bluetooth headset that is connected but silent, with playback, mic, and reconnect checks.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://windows-bluetooth.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://windows-bluetooth.handytasklab.com/guides/windows-bluetooth-headset-help/">Flagship guide</a>
+          <a href="https://windows-bluetooth.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">File Sharing &middot; 7 guides</span>
+          <h4><a href="https://windows-network-share.handytasklab.com/">Windows Network Share Help</a></h4>
+          <p>Remote help for Windows shares that disappear, ask for credentials repeatedly, or deny access.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://windows-network-share.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://windows-network-share.handytasklab.com/guides/windows-network-share-help/">Flagship guide</a>
+          <a href="https://windows-network-share.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">File Migration &middot; 5 guides</span>
+          <h4><a href="https://missing-files.handytasklab.com/">Missing Files After PC Transfer</a></h4>
+          <p>Remote help comparing old and new Windows folders, finding missing files, resolving conflicts, and verifying the copy.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://missing-files.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://missing-files.handytasklab.com/guides/missing-files-after-pc-transfer/">Flagship guide</a>
+          <a href="https://missing-files.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">Email Archive &middot; 14 guides</span>
+          <h4><a href="https://outlook-pst.handytasklab.com/">Outlook PST Archive Help</a></h4>
+          <p>Remote help exporting a classic Outlook PST and verifying folders, email counts, and attachments from a copy.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://outlook-pst.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://outlook-pst.handytasklab.com/guides/outlook-pst-archive-help/">Flagship guide</a>
+          <a href="https://outlook-pst.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">Photo Transfer &middot; 8 guides</span>
+          <h4><a href="https://iphone-photo-export.handytasklab.com/">iPhone Photo Export Help</a></h4>
+          <p>Remote help exporting iPhone photos to an external drive and verifying counts, dates, Live Photos, and file readability.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://iphone-photo-export.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://iphone-photo-export.handytasklab.com/guides/iphone-photo-export-external-drive/">Flagship guide</a>
+          <a href="https://iphone-photo-export.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">Virtualization &middot; 9 guides</span>
+          <h4><a href="https://utm-windows.handytasklab.com/">UTM Windows 11 ARM Help</a></h4>
+          <p>Remote help with UTM Windows 11 ARM installs when the installer cannot find the virtual disk.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://utm-windows.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://utm-windows.handytasklab.com/guides/utm-windows-11-arm-mac/">Flagship guide</a>
+          <a href="https://utm-windows.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+    </div>
+    <h3 class="group-title">Audio, Streaming &amp; Retro PC Gaming</h3>
+    <p class="group-desc">Practical routing, latency, encoder, and boot-media fixes for OBS multi-track audio, game streaming, and x86/handheld setups.</p>
+    <div class="grid">
+      <article class="card">
+        <div>
+          <span class="card-tag">Video Recording &middot; 16 guides</span>
+          <h4><a href="https://obs-audio.handytasklab.com/">OBS Separate Audio Tracks Help</a></h4>
+          <p>Remote OBS help for multi-track recordings that only contain track 1, with source routing and player verification.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://obs-audio.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://obs-audio.handytasklab.com/guides/obs-separate-audio-tracks-help/">Flagship guide</a>
+          <a href="https://obs-audio.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">Game Streaming &middot; 4 guides</span>
+          <h4><a href="https://sunshine-moonlight.handytasklab.com/">Sunshine Moonlight Setup</a></h4>
+          <p>Remote help for Moonlight black screens after Windows sleep, display changes, and encoder resets.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://sunshine-moonlight.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://sunshine-moonlight.handytasklab.com/guides/sunshine-moonlight-setup/">Flagship guide</a>
+          <a href="https://sunshine-moonlight.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">Handheld Emulation &middot; 12 guides</span>
+          <h4><a href="https://steam-deck-emudeck.handytasklab.com/">Steam Deck EmuDeck Setup</a></h4>
+          <p>Remote Steam Deck help when Steam ROM Manager detects games but they do not appear in the Steam library.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://steam-deck-emudeck.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://steam-deck-emudeck.handytasklab.com/guides/steam-deck-emudeck-setup/">Flagship guide</a>
+          <a href="https://steam-deck-emudeck.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-tag">Game Console Boot &middot; 3 guides</span>
+          <h4><a href="https://batocera.handytasklab.com/">Batocera PC Setup</a></h4>
+          <p>Remote Batocera help for x86 PCs: USB boot, firmware mode, controller detection, audio, and one game test.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://batocera.handytasklab.com/">Open hub &rarr;</a>
+          <a href="https://batocera.handytasklab.com/guides/batocera-pc-setup/">Flagship guide</a>
+          <a href="https://batocera.handytasklab.com/diagnostic-kit/">Diagnostic kit</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="featured-guides">
+    <div class="section-head">
+      <h2>Featured Deep Troubleshooting Guides</h2>
+      <p>Direct entry points into our most frequently referenced repair manuals across all 20 hubs. Looking for a specific error message? Browse the <a href="/guides/">complete directory of all 202 guides</a>.</p>
+    </div>
+    <div class="guide-list">
+      <div class="guide-item">
+        <div class="g-site">Plex Remote Access Help</div>
+        <a class="g-title" href="https://plex.handytasklab.com/guides/plex-remote-access-help-plex-remote-access-port-forwarding-1794660215-10/">Plex Port Forwarding Blocked by CGNAT: Recovery Guide</a>
+        <p>Confirm whether CGNAT is blocking your Plex port forward, read the WAN address correctly, and restore remote access with a verified fallback path.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">OBS Separate Audio Tracks Help</div>
+        <a class="g-title" href="https://obs-audio.handytasklab.com/guides/obs-separate-audio-tracks-help-obs-audio-crackling-1794659778-2/">OBS Audio Crackling: Fix Buffer and Sample Rate Glitches</a>
+        <p>Diagnose OBS audio crackling when meters move but recordings lose source audio: buffer checks, sample rate alignment, track routing, and rollback steps.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">OBS Separate Audio Tracks Help</div>
+        <a class="g-title" href="https://obs-audio.handytasklab.com/guides/obs-separate-audio-tracks-help-obs-audio-echo-1794652177-3/">OBS Audio Echo: Stop Doubled Mic and Monitor Loops</a>
+        <p>Trace why OBS audio echo shows a moving meter while the recording stays silent, with track routing checks, log commands, and a safe rollback.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Windows Wireless Printer Help</div>
+        <a class="g-title" href="https://windows-printer.handytasklab.com/guides/windows-wireless-printer-help-hp-printer-offline-but-connected-to-wi-1794661211-10/">HP Printer False Offline Flag: SNMP &amp; Port 9100 Fix</a>
+        <p>Clear a false HP offline status on Windows 11 by checking the queue, port, and SNMP settings, with verification steps and a rollback path.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Windows Wireless Printer Help</div>
+        <a class="g-title" href="https://windows-printer.handytasklab.com/guides/windows-wireless-printer-help-printer-driver-unavailable-windows-1794661247-18/">Printer Driver Unavailable on Windows: Clean Reinstall</a>
+        <p>Diagnose printer driver unavailable errors on Windows, confirm the installed package and port, then reinstall or roll back with a restore point.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Nginx Proxy Manager SSL Help</div>
+        <a class="g-title" href="https://nginx-proxy-manager.handytasklab.com/guides/nginx-proxy-manager-ssl-help-nginx-proxy-manager-ssl-handshake-fail-1794659709-8/">Nginx Proxy Manager SSL Handshake Failed: SNI &amp; TLS Fix</a>
+        <p>Diagnose an Nginx Proxy Manager SSL handshake failure when the certificate exists: check chain order, SNI, TLS versions, and proxy host bindings.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Synology Tailscale Remote Access</div>
+        <a class="g-title" href="https://synology-tailscale.handytasklab.com/guides/synology-tailscale-remote-access-tailscale-exit-node-synology-1794652341-5/">Tailscale Exit Node on Synology: Fix Routing Failures</a>
+        <p>Diagnose why a Synology Tailscale exit node fails on mobile data: check advertisement, IP forwarding, firewall rules, and roll back safely.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Zigbee2MQTT Pairing Help</div>
+        <a class="g-title" href="https://zigbee2mqtt.handytasklab.com/guides/zigbee2mqtt-pairing-help/">Zigbee2MQTT Pairing Failed: Coordinator &amp; Log Triage</a>
+        <p>Trace a failed Zigbee2MQTT pairing from coordinator state through permit-join, device reset, and logs, then verify the join and roll back safely.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Pi-hole Setup Help</div>
+        <a class="g-title" href="https://pi-hole.handytasklab.com/guides/pi-hole-setup-help/">Pi-hole Breaks Internet: Single-Device Test and DNS Rollback</a>
+        <p>Isolate a Pi-hole DNS failure to one device, verify resolution with dig and nslookup, and roll back to your original DNS settings safely.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Nextcloud File Sync Help</div>
+        <a class="g-title" href="https://nextcloud-sync.handytasklab.com/guides/nextcloud-file-sync-help/">Nextcloud Not Syncing? Diagnose Status, Permissions, Conflicts</a>
+        <p>Trace a stalled Nextcloud sync from client status and server logs to permissions and conflict files, with safe repair steps and a clear verification pass.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Paperless-ngx Setup Help</div>
+        <a class="g-title" href="https://paperless.handytasklab.com/guides/paperless-ngx-setup/">Paperless-ngx OCR Not Working: Trace Consume Path and Task Log</a>
+        <p>Trace a Paperless-ngx OCR failure from the consume folder through the task log, confirm the text layer, and roll back safely if a repair goes wrong.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Synology Offsite Backup Restore</div>
+        <a class="g-title" href="https://synology-backup.handytasklab.com/guides/synology-offsite-backup-restore/">Synology Offsite Backup Restore: Sample Restore Verification</a>
+        <p>Diagnose a Synology offsite backup restore that fails or returns incomplete data, then verify the vault with a controlled sample restore before trusting it</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">TrueNAS Immich Photo Backup</div>
+        <a class="g-title" href="https://truenas-immich.handytasklab.com/guides/truenas-immich-photo-backup/">Immich Not Backing Up Photos: Phone, Permission, or Server Fault</a>
+        <p>Find out why Immich stops uploading phone photos by checking the app queue, dataset permissions, and server logs in order, with a safe rollback path.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Windows Bluetooth Headset Help</div>
+        <a class="g-title" href="https://windows-bluetooth.handytasklab.com/guides/windows-bluetooth-headset-help/">Windows Bluetooth Headset No Sound: Output and Mic Routing Fix</a>
+        <p>Diagnose Windows Bluetooth headset no sound by checking output routing, Hands-Free vs Stereo endpoints, and mic privacy settings, with rollback steps.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Windows Network Share Help</div>
+        <a class="g-title" href="https://windows-network-share.handytasklab.com/guides/windows-network-share-help/">Windows Network Share Not Showing: Verify SMB Access First</a>
+        <p>Separate a missing share from a credential failure by testing SMB directly, then apply the smallest safe fix and verify access from the client.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Missing Files After PC Transfer</div>
+        <a class="g-title" href="https://missing-files.handytasklab.com/guides/missing-files-after-pc-transfer/">Files Missing After PC Transfer: Compare Source and Destination</a>
+        <p>Compare source and destination folders to find files missing after a PC transfer, then repair the gaps and verify the copy before deleting the old drive.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Outlook PST Archive Help</div>
+        <a class="g-title" href="https://outlook-pst.handytasklab.com/guides/outlook-pst-archive-help/">Outlook PST Missing Folders: Verify Export Root and Subfolders</a>
+        <p>Trace why an exported PST opens without its folder tree: check the export root, subfolder depth, and view filters, then repair and verify safely.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">iPhone Photo Export Help</div>
+        <a class="g-title" href="https://iphone-photo-export.handytasklab.com/guides/iphone-photo-export-external-drive/">iPhone Export Missing Files or Live Photos: Reconcile the Count</a>
+        <p>Compare iPhone library counts against the drive, find missing HEIC, MOV, and Live Photo pairs, and repair the export without losing originals.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">UTM Windows 11 ARM Help</div>
+        <a class="g-title" href="https://utm-windows.handytasklab.com/guides/utm-windows-11-arm-mac/">UTM Windows 11 ARM No Disk: Virtio Driver and Disk Fix</a>
+        <p>Diagnose why the UTM Windows 11 ARM installer reports no disk, then attach the virtio driver, correct the disk bus, and verify before you reinstall.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Sunshine Moonlight Setup</div>
+        <a class="g-title" href="https://sunshine-moonlight.handytasklab.com/guides/sunshine-moonlight-setup/">Moonlight Black Screen After Sleep: Wake, Display, Encoder Fixes</a>
+        <p>Diagnose a Moonlight black screen after Windows sleep: check host wake state, display topology, and Sunshine encoder logs, then repair and verify safely.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Steam Deck EmuDeck Setup</div>
+        <a class="g-title" href="https://steam-deck-emudeck.handytasklab.com/guides/steam-deck-emudeck-setup/">Steam ROM Manager Not Showing Games: Shortcut Save Fix</a>
+        <p>Diagnose why Steam ROM Manager detects a game but adds no Steam shortcut: parser output, save path, Steam restart, and rollback steps.</p>
+      </div>
+      <div class="guide-item">
+        <div class="g-site">Batocera PC Setup</div>
+        <a class="g-title" href="https://batocera.handytasklab.com/guides/batocera-pc-setup/">Batocera USB Not Booting: Image, Boot Mode, and Drive Fixes</a>
+        <p>Diagnose a Batocera USB that will not boot: verify the image and checksum, fix BIOS or UEFI boot mode, repair the partition layout, and roll back safely.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about-preview">
+    <div class="about-box">
+      <h2>Verification-First Troubleshooting Policy</h2>
+      <p>Every guide across our 20 troubleshooting hubs isolates the failing layer before changing configuration: confirm network reachability, read exact service logs, verify permissions or port bindings, and keep a safe rollback path before touching irreplaceable data.</p>
+      <p style="margin-bottom:0;"><a href="/about/">Read our Editorial &amp; Verification Standards &rarr;</a> &nbsp;|&nbsp; <a href="https://github.com/shizhenli/homelab-windows-troubleshooting-checklists" rel="noopener">View Open-Source CLI Checklists on GitHub &rarr;</a></p>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap footer-row">
+    <div>&copy; 2026 HandyTaskLab &middot; Practical Technical Troubleshooting Guides &amp; Diagnostic Kits</div>
+    <div>
+      <a href="/">Home</a> &middot;
+      <a href="/guides/">All Guides</a> &middot;
+      <a href="/about/">About</a> &middot;
+      <a href="/sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

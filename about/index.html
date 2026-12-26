@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About &amp; Editorial Standards | HandyTaskLab</title>
+<meta name="description" content="HandyTaskLab editorial standards, verification-first troubleshooting methodology, and 20-hub technical scope.">
+<link rel="canonical" href="https://handytasklab.com/about/">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="About &amp; Editorial Standards | HandyTaskLab">
+<meta property="og:description" content="HandyTaskLab editorial standards, verification-first troubleshooting methodology, and 20-hub technical scope.">
+<meta property="og:url" content="https://handytasklab.com/about/">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="/assets/style.css">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9TEJMZ2M2C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  if (location.hostname === 'handytasklab.com' || location.hostname.endsWith('.handytasklab.com')) {
+    gtag('config', 'G-9TEJMZ2M2C');
+    document.addEventListener('click', function(ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.getAttribute('href') || '';
+      if (href.indexOf('/diagnostic-kit') !== -1 || href.indexOf('creem.io') !== -1 || href.indexOf('#consult') !== -1 || href.indexOf('mailto:') === 0) {
+        gtag('event', 'cta_click', { link_url: a.href || href, link_text: (a.textContent || '').trim().slice(0, 80) });
+      }
+    });
+  }
+</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="/">
+      <span class="brand-badge">HT</span>
+      <span>HandyTaskLab</span>
+    </a>
+    <nav class="topnav" aria-label="Main navigation">
+      <a href="/#troubleshooting">Troubleshooting Hubs (20)</a>
+      <a href="/#featured-guides">Featured Guides</a>
+      <a href="/guides/">All 202 Guides</a>
+      <a href="/about/">Editorial Standards</a>
+      <a href="https://github.com/shizhenli/homelab-windows-troubleshooting-checklists" rel="noopener">GitHub Checklists</a>
+    </nav>
+  </div>
+</header>
+<section class="hero" style="padding:36px 0 32px;">
+  <div class="wrap">
+    <span class="hero-kicker">About HandyTaskLab</span>
+    <h1>Editorial &amp; Verification Standards</h1>
+    <p class="lead">How we structure technical troubleshooting manuals, isolate root causes safely, and maintain our 20 dedicated troubleshooting hubs.</p>
+  </div>
+</section>
+<main class="wrap" style="padding-top:28px;">
+  <div class="about-box">
+    <h2>Verification-First Troubleshooting</h2>
+    <p>Generic advice like &ldquo;reinstall the app&rdquo; or &ldquo;factory reset the device&rdquo; wastes hours and risks data loss. Every troubleshooting guide published across HandyTaskLab&rsquo;s 20 technical hubs follows five rules:</p>
+    <ul>
+      <li><strong>Symptom-to-cause triage first:</strong> isolate whether the fault sits in the OS, local network, container config, permissions, or upstream ISP before editing configuration files.</li>
+      <li><strong>Exact commands and log paths:</strong> include concrete PowerShell, Terminal, Linux, or Docker verification commands instead of vague button guesses.</li>
+      <li><strong>Safe rollback path:</strong> keep backups or non-destructive checkpoints before touching critical files (such as Outlook PST archives, Hyper Backup vaults, or partition tables).</li>
+      <li><strong>One focused problem per guide:</strong> consolidate overlapping topics via permanent 301 redirects rather than publishing near-duplicate thin pages.</li>
+      <li><strong>Independent open-source reference:</strong> quick CLI triage checklists are also mirrored in our public GitHub repository <a href="https://github.com/shizhenli/homelab-windows-troubleshooting-checklists" rel="noopener">homelab-windows-troubleshooting-checklists</a>.</li>
+    </ul>
+    <h2>20-Hub Technical Scope</h2>
+    <p>HandyTaskLab maintains 20 standalone troubleshooting hubs covering self-hosted services, Synology &amp; TrueNAS, Windows 11 networking &amp; peripherals, macOS/iPhone data transfer, OBS multi-track audio, and local streaming. All guides are free to read; optional offline Diagnostic Kits and scoped remote consultations support ongoing maintenance.</p>
+    <p><a href="/">&larr; Back to HandyTaskLab Home</a> &nbsp;|&nbsp; <a href="/guides/">Browse All 202 Guides &rarr;</a></p>
+  </div>
+</main>
+<footer>
+  <div class="wrap footer-row">
+    <div>&copy; 2026 HandyTaskLab &middot; Practical Technical Troubleshooting Guides &amp; Diagnostic Kits</div>
+    <div>
+      <a href="/">Home</a> &middot;
+      <a href="/guides/">All Guides</a> &middot;
+      <a href="/about/">About</a> &middot;
+      <a href="/sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
